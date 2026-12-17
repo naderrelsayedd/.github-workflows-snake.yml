@@ -31,3 +31,11 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+        <div align="center">
+
+## Contribution Activity
+
+<img src="https://raw.githubusercontent.com/naderrelsayedd/naderrelsayedd/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
